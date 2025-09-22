@@ -1,8 +1,8 @@
 ## about me
-- 🔭 CS and Mathematics student at the University of Utah
-- 🌱 Currently focusing on bite-sized projects to master fundamentals (Java, Python, C++)
-- 🎮 huge Nintendo and SEGA fan...
+- CS and Mathematics student at the University of Utah
+- Focusing on bite-sized projects to master language fundamentals (Java, Python, C#)
+- huge Nintendo fan 🎮🕹️
 
-thank you for visiting my profile!
+thanks for visiting!
 
-![](https://github.com/tforsythia/tforsythia/blob/main/umbrellakirb.gif)
+<img src="https://github.com/tforsythia/tforsythia/blob/main/umbrellakirb.gif" width="200" alt="Kirby swinging from an umbrella."/>
