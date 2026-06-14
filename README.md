@@ -1,6 +1,6 @@
 ## about me
 - CS and Mathematics student at the University of Utah
-- Focusing on bite-sized projects to master language fundamentals (Java, Python, C#)
+- Focusing on bite-sized projects to master language fundamentals (Python, C++, Rust)
 - huge Nintendo fan 🎮🕹️
 
 thanks for visiting!
